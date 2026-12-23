@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-labelledby="title description">
+  <title id="title">NeetCode — JetRobin189</title>
+  <desc id="description">13 решённых задач: 6 Easy, 7 Medium, 0 Hard. 42 отправки в 2026 году. Снимок на 23.12.2026.</desc>
+  <rect x="0.5" y="0.5" width="499" height="199" rx="14" fill="#0d1d19" stroke="#2c5e47"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="24" y="34" fill="#f2fbf5" font-size="21" font-weight="700">NeetCode</text>
+    <text x="24" y="57" fill="#b9dcc7" font-size="14">JetRobin189</text>
+    <text x="476" y="34" fill="#b9dcc7" font-size="13" text-anchor="end">23.12.2026</text>
+    <line x1="24" y1="72" x2="476" y2="72" stroke="#2c5e47"/>
+    <text x="24" y="115" fill="#91e5a0" font-size="37" font-weight="700">13</text>
+    <text x="77" y="111" fill="#f2fbf5" font-size="16">решено</text>
+    <text x="264" y="115" fill="#91e5a0" font-size="37" font-weight="700">42</text>
+    <text x="319" y="111" fill="#f2fbf5" font-size="16">отправки в 2026</text>
+    <rect x="24" y="132" width="208.6" height="6" rx="3" fill="#91e5a0"/>
+    <rect x="236.6" y="132" width="239.4" height="6" rx="3" fill="#e2bb62"/>
+    <text x="24" y="170" fill="#91e5a0" font-size="15" font-weight="600">Easy · 6</text>
+    <text x="178" y="170" fill="#e2bb62" font-size="15" font-weight="600">Medium · 7</text>
+    <text x="350" y="170" fill="#b9dcc7" font-size="15" font-weight="600">Hard · 0</text>
+  </g>
+</svg>
