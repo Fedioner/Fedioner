@@ -4,7 +4,7 @@
 
 Учусь в РТУ МИРЭА. Пишу сервисы и инструменты на Go, а в учебных проектах разбираюсь с контейнерами, CI/CD и развёртыванием в Kubernetes.
 
-<img src="https://skillicons.dev/icons?i=go,postgres,docker,kubernetes,githubactions,html,css&amp;theme=dark&amp;perline=7" width="288" alt="Технологии: Go, PostgreSQL, Docker, Kubernetes, GitHub Actions, HTML и CSS">
+<img src="https://skillicons.dev/icons?i=go,postgres,docker,kubernetes,githubactions,html,css&amp;theme=dark&amp;perline=7" width="440" alt="Технологии: Go, PostgreSQL, Docker, Kubernetes, GitHub Actions, HTML и CSS">
 
 ## Проекты
 
@@ -18,7 +18,9 @@
 
 [![Статистика LeetCode профиля fedy](https://leetcard.jacoblin.cool/fedy?theme=dark&font=Inter)](https://leetcode.com/u/fedy/)
 
-[Решения задач NeetCode](https://github.com/Fedioner/neetcode-submissions) автоматически попадают в репозиторий через NeetCode GitHub Sync.
+[![NeetCode JetRobin189: 13 задач решено, 42 отправки в 2026 году. Снимок на 23.12.2026.](./assets/neetcode-stats.svg)](https://neetcode.io/user/JetRobin189)
+
+[Решения NeetCode на GitHub](https://github.com/Fedioner/neetcode-submissions)
 
 ## Активность за 31 день
 
