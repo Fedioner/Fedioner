@@ -14,6 +14,8 @@
 
 ## Алгоритмы
 
+[![Статистика LeetCode профиля fedy](https://leetcard.jacoblin.cool/fedy?theme=dark&font=Inter)](https://leetcode.com/u/fedy/)
+
 [Решения задач NeetCode](https://github.com/Fedioner/neetcode-submissions) автоматически попадают в репозиторий через NeetCode GitHub Sync.
 
 ## Активность за 31 день
