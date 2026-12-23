@@ -4,6 +4,8 @@
 
 Учусь в РТУ МИРЭА. Пишу сервисы и инструменты на Go, а в учебных проектах разбираюсь с контейнерами, CI/CD и развёртыванием в Kubernetes.
 
+<img src="https://skillicons.dev/icons?i=go,postgres,docker,kubernetes,githubactions,html,css&amp;theme=dark&amp;perline=7" width="288" alt="Технологии: Go, PostgreSQL, Docker, Kubernetes, GitHub Actions, HTML и CSS">
+
 ## Проекты
 
 | Проект | Что внутри |
