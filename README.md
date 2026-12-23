@@ -11,3 +11,11 @@
 | **[Todo API](https://github.com/Fedioner/todo-api)** | REST API для задач на Go и PostgreSQL. Локальный запуск через Docker Compose, учебный стенд на Kubernetes и CI/CD через GitHub Actions. |
 | **[EmulBash](https://github.com/Fedioner/EmulBash)** | Учебный эмулятор UNIX-оболочки на Go с интерфейсом Fyne. Загружает виртуальную файловую систему из ZIP и поддерживает команды `ls`, `cd` и `mkdir`. |
 | **[Package Graph](https://github.com/Fedioner/package-graph)** | Строит граф прямых и транзитивных зависимостей пакетов PyPI и выводит его в PlantUML. |
+
+## Алгоритмы
+
+[Решения задач NeetCode](https://github.com/Fedioner/neetcode-submissions) автоматически попадают в репозиторий через NeetCode GitHub Sync.
+
+## Активность за 31 день
+
+![График активности Fedioner на GitHub за последние 31 день](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Fedioner&bg_color=0d1d19&color=b9dcc7&line=73cd8a&point=d3f8dc&area=true&area_color=20553e&hide_border=true&hide_title=true)
